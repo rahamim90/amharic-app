@@ -1,0 +1,3 @@
+-- Seed data for local development.
+-- Populated starting in Phase 11 (plan section 14) once the schema (Phase 1)
+-- and initial course content exist. Intentionally empty for now.

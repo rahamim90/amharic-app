@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  /* Original warm identity — not Duolingo green, not barbershop-web's gold/charcoal.
+     Terracotta + deep teal + warm gold, loosely evoking Ethiopian warmth without
+     copying flag colors directly. */
+  --color-terracotta-50: #fdf3ee;
+  --color-terracotta-100: #fbe3d6;
+  --color-terracotta-300: #efaa82;
+  --color-terracotta-400: #e88a5c;
+  --color-terracotta-500: #e1663a;
+  --color-terracotta-600: #c94f27;
+  --color-terracotta-700: #a63d1e;
+
+  --color-teal-50: #eef6f4;
+  --color-teal-100: #d3e9e4;
+  --color-teal-400: #3f9284;
+  --color-teal-500: #1f6f63;
+  --color-teal-600: #185950;
+  --color-teal-700: #12433c;
+
+  --color-gold-300: #f7dd9a;
+  --color-gold-400: #f4c95d;
+  --color-gold-500: #e0ab2c;
+
+  --color-cream-50: #fffdf9;
+  --color-cream-100: #fff8f0;
+  --color-cream-200: #f7ecd9;
+
+  --color-ink-900: #26201b;
+  --color-ink-700: #4a3f36;
+  --color-ink-400: #8a7c6e;
+
+  --color-danger-500: #d64545;
+  --color-success-500: #2f9e5c;
+
+  --font-display: "Rubik", "Heebo", system-ui, sans-serif;
+  --font-body: "Heebo", "Rubik", system-ui, sans-serif;
+  --font-fidel: "Noto Sans Ethiopic", "Heebo", sans-serif;
+
+  --radius-card: 1.25rem;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream-100);
+  color: var(--color-ink-900);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+}
+
+/* Fidel / Latin transliteration must stay LTR even inside an RTL page,
+   without breaking the surrounding Hebrew reading direction. */
+.fidel-text {
+  font-family: var(--font-fidel);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.latin-text {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-variant-numeric: lining-nums;
+}
