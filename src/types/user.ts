@@ -56,6 +56,14 @@ export interface UserHearts {
   lastRefillAt: string;
 }
 
+export interface XpEvent {
+  id: string;
+  userId: string;
+  amount: number;
+  reason: string;
+  createdAt: string;
+}
+
 export interface Achievement {
   id: string;
   code: string;
